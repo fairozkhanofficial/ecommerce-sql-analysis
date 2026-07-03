@@ -1,0 +1,12 @@
+EXPLAIN QUERY PLAN before the index:
+  SCAN TABLE order_items AS oi
+  SEARCH TABLE orders AS o USING INTEGER PRIMARY KEY (rowid=?)
+  USE TEMP B-TREE FOR GROUP BY
+  USE TEMP B-TREE FOR ORDER BY
+  avg over 300 runs: 0.530 ms
+
+EXPLAIN QUERY PLAN after indexing customer_id and the order_id join column:
+  SEARCH TABLE orders AS o USING INDEX idx_orders_customer (customer_id=?)
+  SEARCH TABLE order_items AS oi USING INDEX idx_items_order (order_id=?)
+  USE TEMP B-TREE FOR ORDER BY
+  avg over 300 runs: 0.042 ms

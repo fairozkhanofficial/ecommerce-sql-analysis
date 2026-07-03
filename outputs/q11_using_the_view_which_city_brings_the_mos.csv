@@ -1,0 +1,9 @@
+city,customers,city_revenue,avg_spend_per_customer
+Pune,60,4485650.0,74761.0
+Delhi,60,4465668.0,74428.0
+Bangalore,61,4363214.0,71528.0
+Chennai,66,4310988.0,65318.0
+Kolkata,65,4294444.0,66068.0
+Mumbai,56,4027002.0,71911.0
+Hyderabad,58,4016656.0,69253.0
+Unknown,34,2470202.0,72653.0

@@ -1,0 +1,10 @@
+order_id,order_date,status,order_total
+708,2025-04-05,delivered,904.0
+3889,2025-05-05,delivered,6795.0
+4269,2025-06-17,delivered,1766.0
+3960,2025-08-18,delivered,19839.0
+1304,2026-02-23,returned,4521.0
+1539,2026-02-27,delivered,504.0
+500,2026-04-16,delivered,3448.0
+777,2026-04-27,shipped,3141.0
+1526,2026-06-26,delivered,10346.0
